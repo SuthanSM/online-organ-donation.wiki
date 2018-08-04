@@ -1,0 +1,6 @@
+Welcome to the online-organ-donation wiki!
+
+It is a web based application where a donor can register and open an account by providing required details and declare that he is donating organ/s of his choice.
+
+A hospital can also register to the website and track the availability of the organs based on their requirements according to the patients that are admitted to their hospital. 
+
