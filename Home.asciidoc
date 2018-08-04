@@ -7,6 +7,6 @@ A hospital can also register to the website and track the availability of the or
 XAMPP is the software that is used for this project. To run this application,
 
 1. Install XAMPP server
-2. Copy all the .html, .php files and Images folder into C:\xampp\htdocs\scorer
+2. Copy all the .html, .php files and Images folder into C:\xampp\htdocs\online organ donation
 3. In XAMPP control, start Apache web server and MySQL server
-4. Open a web browser and type http://localhost:80/scorer in the address bar which should open the home page of the web application.
+4. Open a web browser and type http://localhost:80/online organ donation in the address bar which should open the home page of the web application.
